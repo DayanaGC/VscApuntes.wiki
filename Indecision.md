@@ -1,0 +1,1 @@
+[Indecision Componente](https://github.com/DayanaGC/VscApuntes/wiki/Indecision)
