@@ -6,4 +6,4 @@
 
 ## Indecisión 
 
-[Counter Componente](https://github.com/DayanaGC/VscApuntes/wiki/Indecision)
+[Indecisión Componente](https://github.com/DayanaGC/VscApuntes/wiki/Indecisi%C3%B3n
